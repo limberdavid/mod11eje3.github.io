@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LIMBER | Tablero de Tareas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🚀 LIMBER</h1>
+    <p>Organiza tus tareas de forma visual y sencilla</p>
+</header>
+
+<section class="task-input">
+    <input type="text" id="taskInput" placeholder="Nueva tarea para 'Por hacer'...">
+    <button id="addTaskBtn">➕ Agregar</button>
+    <button id="resetBtn">♻ Resetear</button>
+</section>
+
+<main class="board">
+    <div class="column">
+        <h2>📌 Por hacer</h2>
+        <div class="dropzone" id="todo"></div>
+    </div>
+
+    <div class="column">
+        <h2>⚙ En progreso</h2>
+        <div class="dropzone" id="progress"></div>
+    </div>
+
+    <div class="column">
+        <h2>✅ Completado</h2>
+        <div class="dropzone" id="done"></div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
